@@ -1,0 +1,24 @@
+############################
+# Hugo build output
+############################
+public/
+
+############################
+# Local tooling/binaries
+############################
+.tools/
+
+############################
+# Local build artifacts/logs
+############################
+.hugo_build.lock
+lighthouse
+lighthouse_full
+
+############################
+# OS/Editor
+############################
+.DS_Store
+Thumbs.db
+*.log
+

@@ -1,0 +1,62 @@
+baseURL = 'http://localhost:1313/'
+locale = 'zh-cn'
+title = '个人主页'
+theme = 'PaperMod'
+
+enableRobotsTXT = true
+
+defaultContentLanguage = 'zh-cn'
+languageCode = 'zh-cn'
+
+[params]
+description = '纯静态个人主页：基于 Hugo + Markdown + GitHub Pages'
+ShowBreadCrumbs = true
+ShowToc = true
+env = 'production'
+
+mainSections = ['posts']
+
+[params.profileMode]
+enabled = true
+title = 'LZK'
+subtitle = '前端工程化 / 全栈交付 / 自动化部署（示例内容）'
+buttons = [
+  { name = 'Projects', url = '/projects/' },
+  { name = 'Blog', url = '/posts/' },
+  { name = 'Resume', url = '/resume/' },
+  { name = 'Contact', url = '/contact/' }
+]
+
+[menu]
+[[menu.main]]
+name = '首页'
+url = '/'
+weight = 1
+
+[[menu.main]]
+name = 'Projects'
+url = '/projects/'
+weight = 2
+
+[[menu.main]]
+name = 'Blog'
+url = '/posts/'
+weight = 3
+
+[[menu.main]]
+name = 'Resume'
+url = '/resume/'
+weight = 4
+
+[[menu.main]]
+name = 'About'
+url = '/about/'
+weight = 5
+
+[[menu.main]]
+name = 'Contact'
+url = '/contact/'
+weight = 6
+
+[markup.goldmark.renderer]
+unsafe = true
