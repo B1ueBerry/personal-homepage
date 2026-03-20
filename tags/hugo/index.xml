@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Hugo on 个人主页</title><link>https://B1ueBerry.github.io/personal-homepage/tags/hugo/</link><description>Recent content in Hugo on 个人主页</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Fri, 20 Mar 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://B1ueBerry.github.io/personal-homepage/tags/hugo/index.xml" rel="self" type="application/rss+xml"/><item><title>Hello Hugo：从 Markdown 到静态站</title><link>https://B1ueBerry.github.io/personal-homepage/posts/hello-hugo/</link><pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate><guid>https://B1ueBerry.github.io/personal-homepage/posts/hello-hugo/</guid><description>&lt;p&gt;这是一篇示例博客，用于验证：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;文章列表页与详情页正常渲染&lt;/li&gt;
+&lt;li&gt;代码高亮工作正常&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="代码高亮示例"&gt;代码高亮示例&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-js" data-lang="js"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;const&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;greet&lt;/span&gt; &lt;span style="color:#f92672"&gt;=&lt;/span&gt; (&lt;span style="color:#a6e22e"&gt;name&lt;/span&gt;) =&amp;gt; &lt;span style="color:#e6db74"&gt;`Hello, &lt;/span&gt;&lt;span style="color:#e6db74"&gt;${&lt;/span&gt;&lt;span style="color:#a6e22e"&gt;name&lt;/span&gt;&lt;span style="color:#e6db74"&gt;}&lt;/span&gt;&lt;span style="color:#e6db74"&gt;!`&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;console&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;log&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;greet&lt;/span&gt;(&lt;span style="color:#e6db74"&gt;&amp;#34;Hugo&amp;#34;&lt;/span&gt;));
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="下一步"&gt;下一步&lt;/h2&gt;
+&lt;p&gt;后续会补上真实内容，并加入 TOC（目录）与更完整的 SEO 配置。&lt;/p&gt;</description></item><item><title>个人主页（Hugo + GitHub Pages）</title><link>https://B1ueBerry.github.io/personal-homepage/projects/lzk-personal-homepage/</link><pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate><guid>https://B1ueBerry.github.io/personal-homepage/projects/lzk-personal-homepage/</guid><description>&lt;h2 id="概述"&gt;概述&lt;/h2&gt;
+&lt;p&gt;基于 Hugo 生成静态站点，并在 GitHub Pages 上稳定发布个人主页。内容以 Markdown 维护，减少重复劳动，便于长期迭代。&lt;/p&gt;
+&lt;h2 id="亮点"&gt;亮点&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;页面结构：首页 + 项目页 + 博客页 + 简历页 + 联系入口&lt;/li&gt;
+&lt;li&gt;博客能力：代码高亮与目录（TOC）&lt;/li&gt;
+&lt;li&gt;SEO：meta / OpenGraph / canonical / sitemap / robots&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="技术栈"&gt;技术栈&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Hugo（静态站生成）&lt;/li&gt;
+&lt;li&gt;PaperMod 主题（布局与样式）&lt;/li&gt;
+&lt;li&gt;GitHub Actions（构建与发布）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="链接"&gt;链接&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;GitHub Pages：待部署后填写&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>使用 Hugo 搭建个人主页：一个可落地的最小方案</title><link>https://B1ueBerry.github.io/personal-homepage/posts/building-with-hugo/</link><pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate><guid>https://B1ueBerry.github.io/personal-homepage/posts/building-with-hugo/</guid><description>&lt;p&gt;如果你希望使用“纯静态站 + Markdown 内容 + GitHub Pages”，Hugo 是一个非常合适的选择。&lt;/p&gt;
+&lt;h2 id="为什么-hugo"&gt;为什么 Hugo&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;构建速度快&lt;/li&gt;
+&lt;li&gt;Markdown 维护成本低&lt;/li&gt;
+&lt;li&gt;主题生态成熟&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="目录结构建议"&gt;目录结构建议&lt;/h2&gt;
+&lt;p&gt;常见结构可以是：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;content/posts&lt;/code&gt;：博客文章&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;content/projects&lt;/code&gt;：项目展示&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;content/about.md&lt;/code&gt; / &lt;code&gt;content/resume.md&lt;/code&gt;：独立页面&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;static&lt;/code&gt;：静态资源（PDF、图片等）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="代码片段"&gt;代码片段&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-toml" data-lang="toml"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;[&lt;span style="color:#a6e22e"&gt;params&lt;/span&gt;]
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#a6e22e"&gt;homeInfoParams&lt;/span&gt; = { &lt;span style="color:#a6e22e"&gt;Title&lt;/span&gt; = &lt;span style="color:#e6db74"&gt;&amp;#34;LZK&amp;#34;&lt;/span&gt;, &lt;span style="color:#a6e22e"&gt;Content&lt;/span&gt; = &lt;span style="color:#e6db74"&gt;&amp;#34;...&amp;#34;&lt;/span&gt; }
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item></channel></rss>

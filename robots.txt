@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://B1ueBerry.github.io/personal-homepage/sitemap.xml
